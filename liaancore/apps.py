@@ -14,4 +14,4 @@ class LiaanCoreAdminConfig(AdminConfig):
     registra User/Group normalmente.
     """
 
-    default_site = 'Mapeamento.admin.MapeamentoAdminSite'
+    default_site = 'Mapeamento.admin_site.MapeamentoAdminSite'
