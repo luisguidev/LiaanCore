@@ -7,11 +7,11 @@ from .models import Computador, Agendamento
 
 @admin.register(Computador)
 class ComputadorAdmin(admin.ModelAdmin):
-    list_display = ('nome', 'placa_de_video', 'status', 'ip_lm_studio')
+    list_display = ('nome', 'placa_de_video', 'status', 'ip_lm_studio', 'id_anydesk', 'id_rustdesk')
 
     list_filter = ('status', 'placa_de_video')
 
-    search_fields = ('nome', 'placa_de_video', 'id_anydesk')
+    search_fields = ('nome', 'placa_de_video', 'id_anydesk', 'id_rustdesk')
 
     # 'Ocupado' não é gravado: o status é calculado a partir dos agendamentos.
     list_editable = ('status',)

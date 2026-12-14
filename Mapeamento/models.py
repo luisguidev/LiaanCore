@@ -9,6 +9,7 @@ class Computador(models.Model):
     ip_lm_studio = models.GenericIPAddressField(null=True, blank=True, verbose_name="LM-Studio")
     placa_de_video = models.CharField(max_length=150, verbose_name="Placa de Vídeo")
     id_anydesk = models.CharField(max_length=50, null=True, blank=True, verbose_name="AnyDesk")
+    id_rustdesk = models.CharField(max_length=50, null=True, blank=True, verbose_name="RustDesk")
 
     # 'status' guarda APENAS o estado manual do equipamento.
     # 'Ocupado' NÃO é salvo no banco: é sempre calculado a partir dos

@@ -1,0 +1,156 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como usar o RustDesk - Liaancore</title>
+    <link rel="stylesheet" href="{% static 'mapeamento/style.css' %}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="{% static 'mapeamento/favicon_liaan.ico' %}" type="image/x-icon">
+</head>
+<body>
+    <header class="header-page">
+        <div class="header-inner">
+            <h1>liaancore</h1>
+            <span class="current-user">Guia do RustDesk</span>
+        </div>
+    </header>
+
+    <div class="container help-container">
+        <p class="help-eyebrow">Acesso remoto aos computadores do laboratório via Rustdesk</p>
+        <h2 class="page-title help-title">Como configurar o RustDesk</h2>
+        <p class="help-intro">
+            Após a Instalação.
+            Siga os passos abaixo para configurar o Rustdesk no seu computador.
+        </p>
+
+        <section class="help-section">
+            <div class="help-step-header">
+                <span class="help-step-number">1</span>
+                <h3>Baixe e instale o RustDesk</h3>
+            </div>
+            <p>
+                Acesse o site oficial e faça o download da versão para o seu sistema operacional
+                (Windows, Linux, macOS, Android ou iOS):
+            </p>
+            <p>
+                <a class="help-link" href="https://rustdesk.com/" target="_blank" rel="noopener noreferrer">
+                    https://rustdesk.com/
+                </a>
+            </p>
+            <p class="help-note">Sempre baixe pelo site oficial para garantir que está instalando a versão correta e segura.</p>
+        </section>
+
+        <section class="help-section">
+            <div class="help-step-header">
+                <span class="help-step-number">2</span>
+                <h3>Abra o aplicativo e acesse as configurações</h3>
+            </div>
+            <p>
+                Com o RustDesk aberto, clique no ícone de <strong>três pontos (⋮)</strong>, ao lado do seu ID,
+                e selecione a opção de configurações.
+            </p>
+            <figure class="help-figure">
+                <img src="{% static 'mapeamento/rustdesk/step1.jpeg' %}" alt="Tela inicial do RustDesk com o menu de três pontos destacado">
+                <figcaption>Menu de opções do RustDesk (três pontos).</figcaption>
+            </figure>
+        </section>
+
+        <section class="help-section">
+            <div class="help-step-header">
+                <span class="help-step-number">3</span>
+                <h3>Defina sua senha de acesso</h3>
+            </div>
+            <p>
+                Na aba <strong>Rede</strong>, Clique na opção de "Desbloquear configurações de rede" utilizando sua senha SUDO ou aceitando a permissão do Rustdesk no windows.
+            </p>
+            <figure class="help-figure">
+                <img src="{% static 'mapeamento/rustdesk/step2.png' %}" alt="Configurações de segurança do RustDesk com o campo de senha">
+                <figcaption>Definição da senha na aba Segurança.</figcaption>
+            </figure>
+        </section>
+
+        <section class="help-section">
+            <div class="help-step-header">
+                <span class="help-step-number">4</span>
+                <h3>Configure a rede</h3>
+            </div>
+            <p>
+                Após desbloquear as configurações de rede na aba <strong>Rede</strong>, ative a opção <strong>Usar WebSocket</strong> e depois
+                clique em "<strong>Servidor de ID/Relay</strong>"  para abrir as configurações do servidor.
+            </p>
+            <figure class="help-figure">
+                <img src="{% static 'mapeamento/rustdesk/step3.png' %}" alt="Aba Rede do RustDesk com a opção Usar WebSocket e o botão de servidor ID/Relay">
+                <figcaption>Aba Rede com a opção "Usar WebSocket" e o acesso ao servidor de ID/Retransmissão.</figcaption>
+            </figure>
+        </section>
+
+        <section class="help-section">
+            <div class="help-step-header">
+                <span class="help-step-number">5</span>
+                <h3>Importe a configuração do servidor</h3>
+            </div>
+            <p>
+                Copie o código de configuração abaixo, clique em <strong>Importar servidor</strong>
+                (ícone de colar/importar) e confirme em <strong>OK</strong>.
+            </p>
+
+            <div class="help-code-block">
+                <p class="help-code-label">Código de configuração (clique em "Copiar")</p>
+                <div class="help-code-row">
+                    <code id="rustdesk-config">=0nI9kVcaVlWZVUZrZkZQ9UZrplVxoUblREV2Z1Z44kWQNVeWdFTURGRKdnSHtmI6ISeltmIsIyZy9mLz5GZrNWdk5yYmVXLuFWYpx2LvozcwRHdoJiOikGchJCLicmcv5ycuR2ajVHZuMmZ11ibhFWasJiOikXYsVmciwiInJ3buMnbkt2Y1RmLjZWdt4WYhlGbiojI0N3boJye</code>
+                    <button type="button" class="help-copy-btn" id="copy-rustdesk-config" data-copy-target="rustdesk-config">Copiar</button>
+                </div>
+            </div>
+
+            <figure class="help-figure">
+                <img src="{% static 'mapeamento/rustdesk/step4.jpeg' %}" alt="Tela de servidor ID/Retransmissão com a opção de importar configuração">
+                <figcaption>Importe o código e clique em OK para aplicar a configuração.</figcaption>
+            </figure>
+        </section>
+
+        <section class="help-section help-section-final">
+            <div class="help-step-header">
+                <span class="help-step-number ok">✓</span>
+                <h3>Pronto!</h3>
+            </div>
+            <p>
+                Com a configuração aplicada, seu RustDesk já está pronto para conexão.<br>
+                Use o <strong>ID Rustdesk</strong> mostrado na página de Agendamentos e entre em contato com os Admnistradores para saber a senha de acesso dos PCs Servidores ou Eventuais erros na instalação/Configuração do Rustdesk.
+            </p>
+            <p><a class="help-link" href="{% url 'mapeamento:home' %}">Voltar ao painel de agendamentos</a></p>
+        </section>
+    </div>
+
+    <script>
+        (function () {
+            const btn = document.getElementById('copy-rustdesk-config');
+            const code = document.getElementById('rustdesk-config');
+            if (!btn || !code) return;
+
+            btn.addEventListener('click', async function () {
+                const text = code.textContent.trim();
+                try {
+                    await navigator.clipboard.writeText(text);
+                    btn.textContent = 'Copiado!';
+                    btn.classList.add('copied');
+                    setTimeout(function () {
+                        btn.textContent = 'Copiar';
+                        btn.classList.remove('copied');
+                    }, 1800);
+                } catch (e) {
+                    const range = document.createRange();
+                    range.selectNodeContents(code);
+                    const selection = window.getSelection();
+                    selection.removeAllRanges();
+                    selection.addRange(range);
+                    btn.textContent = 'Selecione e copie';
+                }
+            });
+        })();
+    </script>
+</body>
+</html>

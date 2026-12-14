@@ -37,7 +37,12 @@
             </ul>
         {% endif %}
 
-        <h2 class="page-title">Gerenciamento - LIAAN</h2>
+        <div class="page-heading">
+            <h2 class="page-title">Gerenciamento - LIAAN</h2>
+            <a class="help-link-inline" href="{% url 'mapeamento:guia_rustdesk' %}" target="_blank" rel="noopener noreferrer">
+                Como Configurar o Rustdesk?
+            </a>
+        </div>
 
         <!-- Barra de Filtros Minimalista -->
         <div class="filters-bar">
@@ -96,6 +101,9 @@
 
                         <span class="spec-key">ANYDESK</span>
                         <span class="spec-value copyable-data">{{ card.anydesk|default:"N/A" }}</span>
+
+                        <span class="spec-key">RUSTDESK</span>
+                        <span class="spec-value copyable-data">{{ card.rustdesk|default:"N/A" }}</span>
                     </div>
 
                     <div class="agendamentos-card-list">

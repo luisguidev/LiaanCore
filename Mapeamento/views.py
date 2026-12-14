@@ -74,6 +74,7 @@ def _serializar_computadores(agendamentos_por_pc, request):
             'gpu': computador.placa_de_video,
             'ip': computador.ip_lm_studio,
             'anydesk': computador.id_anydesk,
+            'rustdesk': computador.id_rustdesk,
             'status': status,
             'rotulo': rotulo_status(status),
             'em_manutencao': computador.status == STATUS_MANUTENCAO,
@@ -141,6 +142,12 @@ def _montar_contexto(request, agendamento_form=None, modal_aberto=False, pc_id=N
 @login_required
 def lista_computadores(request):
     return render(request, 'mapeamento/main.html', _montar_contexto(request))
+
+
+@login_required
+def guia_rustdesk(request):
+    """Página de orientação para instalar e configurar o RustDesk."""
+    return render(request, 'mapeamento/rustdesk.html')
 
 
 @login_required

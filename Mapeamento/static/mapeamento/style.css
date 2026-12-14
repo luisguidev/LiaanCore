@@ -668,3 +668,215 @@ body {
     color: #52525b;
     cursor: not-allowed;
 }
+/* --- Link de ajuda (painel) --- */
+.page-heading {
+    margin-bottom: 30px;
+}
+
+.page-heading .page-title {
+    margin-bottom: 8px;
+}
+
+.help-link-inline {
+    color: #ff6a2e;
+    font-size: 0.9rem;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255, 106, 46, 0.45);
+    padding-bottom: 2px;
+    transition: color 0.2s, border-color 0.2s;
+}
+
+.help-link-inline:hover {
+    color: #ff8a5c;
+    border-color: #ff8a5c;
+}
+
+/* --- Página de guia (RustDesk) --- */
+.help-container {
+    max-width: 860px;
+}
+
+.help-eyebrow {
+    color: #ff6a2e;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    margin: 0 0 10px 0;
+}
+
+.help-title {
+    margin-bottom: 16px;
+}
+
+.help-intro {
+    color: #b8b8c2;
+    line-height: 1.7;
+    margin: 0 0 32px 0;
+    font-size: 0.98rem;
+}
+
+.help-section {
+    border: 1px solid var(--card-border);
+    background: #050505;
+    border-radius: 8px;
+    padding: 28px;
+    margin-bottom: 20px;
+}
+
+.help-section p {
+    color: #d6d6dc;
+    line-height: 1.75;
+    margin: 0 0 14px 0;
+}
+
+.help-section p:last-child {
+    margin-bottom: 0;
+}
+
+.help-step-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 16px;
+}
+
+.help-step-header h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #f2f2f2;
+}
+
+.help-step-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    border-radius: 50%;
+    border: 1px solid #ff6a2e;
+    color: #ff6a2e;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.help-step-number.ok {
+    border-color: #3fb950;
+    color: #3fb950;
+}
+
+.help-link {
+    color: #ff8a5c;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255, 138, 92, 0.35);
+    word-break: break-word;
+    transition: color 0.2s, border-color 0.2s;
+}
+
+.help-link:hover {
+    color: #ff6a2e;
+    border-color: #ff6a2e;
+}
+
+.help-note {
+    color: #9a9aa5 !important;
+    font-size: 0.88rem;
+}
+
+.help-figure {
+    margin: 20px 0 0 0;
+}
+
+.help-figure img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    border: 1px solid #2a2a2f;
+    background: #0a0a0a;
+}
+
+.help-figure figcaption {
+    margin-top: 10px;
+    color: #8f8f99;
+    font-size: 0.82rem;
+    line-height: 1.5;
+}
+
+.help-code-block {
+    margin: 18px 0 4px 0;
+    border: 1px solid #2f2f35;
+    border-radius: 6px;
+    background: #0b0b0c;
+    overflow: hidden;
+}
+
+.help-code-label {
+    margin: 0 !important;
+    padding: 10px 14px;
+    font-size: 0.78rem;
+    color: #9a9aa5 !important;
+    border-bottom: 1px solid #2a2a2f;
+    background: #111113;
+}
+
+.help-code-row {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    padding: 14px;
+}
+
+.help-code-row code {
+    flex: 1;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.78rem;
+    line-height: 1.7;
+    color: #d7d7de;
+    word-break: break-all;
+    white-space: pre-wrap;
+}
+
+.help-copy-btn {
+    background: transparent;
+    border: 1px solid #3a3a40;
+    color: #ededed;
+    border-radius: 4px;
+    padding: 8px 14px;
+    font-family: inherit;
+    font-size: 0.78rem;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: border-color 0.2s, color 0.2s, background-color 0.2s;
+}
+
+.help-copy-btn:hover {
+    border-color: #ff6a2e;
+    color: #ff6a2e;
+}
+
+.help-copy-btn.copied {
+    border-color: #3fb950;
+    color: #3fb950;
+}
+
+.help-section-final {
+    border-color: #2a3a2d;
+}
+
+@media (max-width: 700px) {
+    .help-section {
+        padding: 20px;
+    }
+
+    .help-code-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .help-copy-btn {
+        width: 100%;
+    }
+}

@@ -7,6 +7,9 @@ urlpatterns = [
     # Painel principal em /agendamento/
     path('', views.lista_computadores, name='home'),
 
+    # Guia de instalação/configuração do RustDesk
+    path('rustdesk/', views.guia_rustdesk, name='guia_rustdesk'),
+
     # Criação de agendamento em /agendamento/agendar/
     path('agendar/', views.agendar_computador, name='agendar'),
 
